@@ -25,7 +25,6 @@ Generated variants:
 
 ## How to run
 
-```bash
 python src/cli.py examples/prompts.txt
  or
 python src/cli.py examples/prompts.txt --model mock
