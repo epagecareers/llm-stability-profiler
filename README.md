@@ -1,7 +1,15 @@
 # llm-stability-profiler
 Measures behavioral consistency of large language models under prompt variation.
 
-## Why this matters
+
+## Ecosystem
+
+This tool is one component of a two-part LLM evaluation pipeline.
+`llm-stability-profiler` measures *where* model outputs vary under prompt changes;
+`hallucination-audit` evaluates *whether* those outputs are grounded in evidence.
+Used together, they support reproducible, end-to-end AI output auditing.
+
+## Why
 
 LLMs can produce different answers to slightly different prompts.  
 This tool explores that behavior by generating prompt variants and comparing responses.
