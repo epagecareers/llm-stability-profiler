@@ -27,3 +27,25 @@ Generated variants:
 
 ```bash
 python src/cli.py examples/prompts.txt
+ or
+python src/cli.py examples/prompts.txt --model mock
+
+## Output
+Results are saved to
+results.json
+
+## Project Structure
+
+src/
+  cli.py        # main entry point
+  perturb.py    # prompt variations
+  runner.py     # model interface
+
+examples/
+  prompts.txt   # sample prompts
+
+## Notes
+
+- Default mode uses mock responses
+- Real model integration is optional
+- Designed for experimentation and future expansion
