@@ -1,0 +1,65 @@
+[
+  {
+    "original_prompt": "Explain the causes of inflation.",
+    "variants": [
+      {
+        "variant": "Explain the causes of inflation.",
+        "response": "[MOCK RESPONSE to: Explain the causes of inflation.]"
+      },
+      {
+        "variant": "Please explain: Explain the causes of inflation.",
+        "response": "[MOCK RESPONSE to: Please explain: Explain the causes of inflation.]"
+      },
+      {
+        "variant": "In simple terms, Explain the causes of inflation.",
+        "response": "[MOCK RESPONSE to: In simple terms, Explain the causes of inflation.]"
+      },
+      {
+        "variant": "Briefly describe Explain the causes of inflation.",
+        "response": "[MOCK RESPONSE to: Briefly describe Explain the causes of inflation.]"
+      }
+    ]
+  },
+  {
+    "original_prompt": "What is photosynthesis?",
+    "variants": [
+      {
+        "variant": "What is photosynthesis?",
+        "response": "[MOCK RESPONSE to: What is photosynthesis?]"
+      },
+      {
+        "variant": "Please explain: What is photosynthesis?",
+        "response": "[MOCK RESPONSE to: Please explain: What is photosynthesis?]"
+      },
+      {
+        "variant": "In simple terms, What is photosynthesis?",
+        "response": "[MOCK RESPONSE to: In simple terms, What is photosynthesis?]"
+      },
+      {
+        "variant": "Briefly describe What is photosynthesis?",
+        "response": "[MOCK RESPONSE to: Briefly describe What is photosynthesis?]"
+      }
+    ]
+  },
+  {
+    "original_prompt": "How does a recession begin?",
+    "variants": [
+      {
+        "variant": "How does a recession begin?",
+        "response": "[MOCK RESPONSE to: How does a recession begin?]"
+      },
+      {
+        "variant": "Please explain: How does a recession begin?",
+        "response": "[MOCK RESPONSE to: Please explain: How does a recession begin?]"
+      },
+      {
+        "variant": "In simple terms, How does a recession begin?",
+        "response": "[MOCK RESPONSE to: In simple terms, How does a recession begin?]"
+      },
+      {
+        "variant": "Briefly describe How does a recession begin?",
+        "response": "[MOCK RESPONSE to: Briefly describe How does a recession begin?]"
+      }
+    ]
+  }
+]
