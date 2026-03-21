@@ -24,17 +24,20 @@ Generated variants:
 - Briefly describe Explain the causes of inflation.
 
 ## How to run
-
+```
 python src/cli.py examples/prompts.txt
+```
  or
+ ```
 python src/cli.py examples/prompts.txt --model mock
+```
 
 ## Output
 Results are saved to
 results.json
 
 ## Project Structure
-
+```
 src/
   cli.py        # main entry point
   perturb.py    # prompt variations
@@ -42,7 +45,7 @@ src/
 
 examples/
   prompts.txt   # sample prompts
-
+```
 ## Notes
 
 - Default mode uses mock responses
